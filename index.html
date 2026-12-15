@@ -140,7 +140,7 @@ function render(){tabs();var h="",dis=st.sending||!valid();
     h=card("DRIVE &amp; LOAD","Dimmed items don't apply to the "+(p==="cb30"?"CB30 Platform":"Reach Platform")+".","&#9881;",'<div class="grid2">'+
         tile("Drive Pair (Col B)",2,p==="cb30")+tile("Drive Single (Col C)",3,p==="reach")+tile("Load (Col D)",4,p==="reach")+tile("Steer (Col E)",5,p==="cb30")+'</div>')+
       card("CHAINS","","&#128279;",'<div class="grid2">'+tile("free lift (BL6) [Col G]",7,p==="reach")+tile("free lift (BL8) [Col H]",8,p==="cb30")+tile("main chains [Col I]",9,true)+'</div>')+
-      card("SENSORS &amp; CHARGING","","&#9889;",'<div class="grid2">'+tile("Laser Nav (Col N)",14,true)+tile("Charger Plates (Col P)",16,true)+tile("Filters (Col Q)",17,true)+tile("Absolute encoder (Col R)",18,true)+'</div>')+
+      card("SENSORS &amp; CHARGING","","&#9889;",'<div class="grid2">'+tile("Laser Nav (Col N)",14,true)+tile("Charger Plates (Col P)",16,true)+tile("Filters (Col Q)",17,true)+tile("Absolute encoder (Col R)",18,true)+tile("Main line contactor (Q9)",19,true)+'</div>')+
       card("CALIBRATION","","&#9678;",cal("autocalibration",11,"Col K (Inherits Footer M Color)")+cal("Manual calibration + (PLS)",12,"Col L (Col M Untouched)"))+
       '<button class="act" onclick="transmitStaged()"'+(!st.staged||dis?" disabled":"")+'>&#11014; '+(st.staged?"Transmit: "+esc(st.staged.name):"Select a target to transmit")+'</button>'+
       '<button class="out" onclick="resetAsk()"'+(dis?" disabled":"")+'>&#8634; Reset Autocal (Col K)</button>'}
